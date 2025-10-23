@@ -29,4 +29,6 @@ The dataset is highly imbalanced, and the model is trained to identify rare frau
 
 ---
 
-## 📂 Project Structure
+## 📂 Project Structure 
+
+explore in Google Colab :- https://colab.research.google.com/drive/1oiDDzStw_NaOquN-ewOCxB7Wt77n4Wi_?usp=sharing
